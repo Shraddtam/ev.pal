@@ -1,0 +1,27 @@
+{
+  "_disclaimer": "ILLUSTRATIVE SEED CHARGERS for offline/fallback demo use when live OpenStreetMap Overpass lookup is unavailable or disabled. Verify charger availability and tariffs on the operator app.",
+  "chargers": [
+    {"name": "Connaught Place EV Hub (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Delhi", "state": "Delhi", "lat": 28.6315, "lon": 77.2167, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 18.0},
+    {"name": "Nehru Place Charging Plaza (Illustrative)", "operator": "EESL / BSES", "city": "Delhi", "state": "Delhi", "lat": 28.5494, "lon": 77.2519, "connector_type": "CCS2 / Bharat DC-001", "power_kw": 50, "price_per_kwh": 16.5},
+    {"name": "CyberHub Fast Charger (Illustrative)", "operator": "Statiq", "city": "Gurugram", "state": "Haryana", "lat": 28.4950, "lon": 77.0895, "connector_type": "CCS2", "power_kw": 60, "price_per_kwh": 19.0},
+    {"name": "Noida Sector 18 Mall Charger (Illustrative)", "operator": "Jio-bp pulse", "city": "Noida", "state": "Uttar Pradesh", "lat": 28.5708, "lon": 77.3260, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 18.5},
+    {"name": "BKC Commercial EV Hub (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Mumbai", "state": "Maharashtra", "lat": 19.0653, "lon": 72.8682, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 19.5},
+    {"name": "Powai Lakeside DC Station (Illustrative)", "operator": "Jio-bp pulse", "city": "Mumbai", "state": "Maharashtra", "lat": 19.1176, "lon": 72.9060, "connector_type": "CCS2", "power_kw": 120, "price_per_kwh": 21.0},
+    {"name": "Lower Parel Charging Bay (Illustrative)", "operator": "Zeon Charging", "city": "Mumbai", "state": "Maharashtra", "lat": 18.9977, "lon": 72.8300, "connector_type": "CCS2 / Type 2", "power_kw": 50, "price_per_kwh": 18.0},
+    {"name": "Hinjewadi Phase 1 EV Point (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Pune", "state": "Maharashtra", "lat": 18.5913, "lon": 73.7389, "connector_type": "CCS2", "power_kw": 50, "price_per_kwh": 18.0},
+    {"name": "Koregaon Park AC/DC Point (Illustrative)", "operator": "Ather Grid", "city": "Pune", "state": "Maharashtra", "lat": 18.5362, "lon": 73.8940, "connector_type": "Ather Grid / Type 2", "power_kw": 7.4, "price_per_kwh": 12.0},
+    {"name": "Indiranagar 100ft Rd Hub (Illustrative)", "operator": "BESCOM / Ather Grid", "city": "Bengaluru", "state": "Karnataka", "lat": 12.9784, "lon": 77.6408, "connector_type": "CCS2 / Ather Grid", "power_kw": 50, "price_per_kwh": 15.0},
+    {"name": "MG Road Metro Charging Plaza (Illustrative)", "operator": "BESCOM", "city": "Bengaluru", "state": "Karnataka", "lat": 12.9756, "lon": 77.6066, "connector_type": "CCS2 / Bharat AC-001", "power_kw": 30, "price_per_kwh": 14.0},
+    {"name": "Electronic City Phase 1 Hub (Illustrative)", "operator": "Zeon Charging", "city": "Bengaluru", "state": "Karnataka", "lat": 12.8452, "lon": 77.6602, "connector_type": "CCS2", "power_kw": 60, "price_per_kwh": 18.0},
+    {"name": "Whitefield ITPL Fast Charger (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Bengaluru", "state": "Karnataka", "lat": 12.9850, "lon": 77.7366, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 18.5},
+    {"name": "T. Nagar Express Charging (Illustrative)", "operator": "Zeon Charging", "city": "Chennai", "state": "Tamil Nadu", "lat": 13.0418, "lon": 80.2341, "connector_type": "CCS2 / CHAdeMO", "power_kw": 60, "price_per_kwh": 19.0},
+    {"name": "OMR Sholinganallur EV Hub (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Chennai", "state": "Tamil Nadu", "lat": 12.9010, "lon": 80.2279, "connector_type": "CCS2", "power_kw": 50, "price_per_kwh": 18.0},
+    {"name": "HITEC City Cyber Towers Hub (Illustrative)", "operator": "Fortum / TSREDCO", "city": "Hyderabad", "state": "Telangana", "lat": 17.4504, "lon": 78.3808, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 17.5},
+    {"name": "Banjara Hills Road 12 Charger (Illustrative)", "operator": "Jio-bp pulse", "city": "Hyderabad", "state": "Telangana", "lat": 17.4156, "lon": 78.4347, "connector_type": "CCS2", "power_kw": 60, "price_per_kwh": 18.5},
+    {"name": "SG Highway EV Superhub (Illustrative)", "operator": "Tata Power EZ Charge", "city": "Ahmedabad", "state": "Gujarat", "lat": 23.0300, "lon": 72.5070, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 18.0},
+    {"name": "MI Road Central EV Point (Illustrative)", "operator": "Statiq", "city": "Jaipur", "state": "Rajasthan", "lat": 26.9154, "lon": 75.8065, "connector_type": "CCS2", "power_kw": 30, "price_per_kwh": 17.0},
+    {"name": "Sector 17 Plaza EV Station (Illustrative)", "operator": "CREST / EESL", "city": "Chandigarh", "state": "Chandigarh", "lat": 30.7398, "lon": 76.7827, "connector_type": "CCS2 / Bharat AC-001", "power_kw": 50, "price_per_kwh": 15.0},
+    {"name": "Edappally Lulu EV Hub (Illustrative)", "operator": "KSEB / Zeon", "city": "Kochi", "state": "Kerala", "lat": 10.0261, "lon": 76.3083, "connector_type": "CCS2 / Type 2", "power_kw": 60, "price_per_kwh": 16.0},
+    {"name": "Salt Lake Sector V EV Hub (Illustrative)", "operator": "NKDA / Tata Power", "city": "Kolkata", "state": "West Bengal", "lat": 22.5735, "lon": 88.4331, "connector_type": "CCS2", "power_kw": 50, "price_per_kwh": 17.5}
+  ]
+}

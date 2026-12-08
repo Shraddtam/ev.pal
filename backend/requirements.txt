@@ -1,0 +1,26 @@
+# EV Pal backend — minimal dependency set for the MVP.
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+pydantic==2.13.5
+python-multipart==0.0.32
+python-dotenv>=1.2.2
+
+# Provider-neutral LLM adapter (Gemini implementation)
+google-genai>=1.0.0
+
+# Persistence and migrations. SQLite is used by default; PostgreSQL works by
+# setting DATABASE_URL to a PostgreSQL SQLAlchemy URL.
+SQLAlchemy==2.0.46
+alembic==1.18.4
+
+# ML: SOH regression (also used by ml/train_soh_model.py)
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy==2.5.3
+joblib==1.6.0
+
+# RAG-lite policy Q&A (TF-IDF retrieval + markdown frontmatter parsing)
+PyYAML==6.0.3
+
+# Testing
+pytest==9.1.1

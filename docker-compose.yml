@@ -1,0 +1,28 @@
+# Optional PostgreSQL 16 service for production / multi-user EV Pal deployment.
+# Start with: docker compose up -d
+# Then set in .env:
+#   DATABASE_URL=postgresql+psycopg://evpal:evpal_dev_password@127.0.0.1:5432/evpal
+# And run migrations:
+#   cd backend && alembic upgrade head
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: evpal-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: evpal
+      POSTGRES_USER: evpal
+      POSTGRES_PASSWORD: evpal_dev_password
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - evpal_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U evpal -d evpal"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  evpal_pgdata:

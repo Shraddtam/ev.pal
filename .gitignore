@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+backend/logs/
+backend/tests/_runtime_artifacts/
+logs/
+backend/ev_pal.db
+*.db
+*.db-shm
+*.db-wal
+data/owner_uploads/
+data/.jwt_dev_secret
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
